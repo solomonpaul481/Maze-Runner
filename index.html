@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>AKSHAY – THE NIGHTMARE MAZE</title>
+<meta name="description" content="A 3D horror survival maze game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<div id="game"></div>
+<div id="aura1" class="aura"></div><div id="aura2" class="aura"></div>
+<div id="flash"></div><div id="hurt"></div><div id="vig"></div>
+
+<div id="hud" class="hide">
+  <div id="tl">
+    <div id="pname">AKSHAY</div>
+    <div class="bar"><i id="hpF"></i><span>HEALTH</span></div>
+    <div class="bar"><i id="stF"></i><span>STAMINA</span></div>
+    <div class="bar"><i id="btF"></i><span>FLASHLIGHT</span></div>
+  </div>
+  <div id="tc"><div id="stageName"></div><div id="timer">00:00</div></div>
+  <div id="tr">
+    <button id="btnPause">❚❚</button>
+    <div id="keysTxt">🗝 0/0</div>
+    <canvas id="mini" width="120" height="120"></canvas>
+  </div>
+  <div id="alert"></div>
+  <div id="banner"></div>
+  <div id="hint"></div>
+</div>
+
+<div id="mobile" class="hide">
+  <div id="joy"><div id="knob"></div></div>
+  <button id="bSprint">RUN</button>
+  <button id="bLight">🔦</button>
+  <button id="bAct">E</button>
+</div>
+
+<div id="scare"><img id="scareImg" alt=""></div>
+
+<div id="menu" class="panel">
+  <h1>AKSHAY</h1><h2>THE NIGHTMARE MAZE</h2>
+  <button id="btnNew">NEW GAME</button>
+  <button id="btnCont" class="hide">CONTINUE</button>
+  <p class="help">Find the keys, avoid <b class="p">AKHIL</b> and <b class="r">JATIN</b>, reach the exit portal.<br>
+  <b>WASD</b> move · <b>Mouse</b> look · <b>Shift</b> sprint · <b>E</b> hide/interact · <b>F</b> flashlight · <b>Esc</b> pause<br>
+  <small>Headphones on. Loud screams ahead. 🔊</small></p>
+</div>
+<div id="pause" class="panel hide"><h2>PAUSED</h2><button id="btnResume">RESUME</button><button id="btnQuit">MAIN MENU</button></div>
+<div id="over" class="panel hide"><h1 class="r">YOU WERE CAUGHT</h1><p id="overTxt"></p><button id="btnRetry">RETRY</button></div>
+<div id="win" class="panel hide"><h1 class="g">YOU ESCAPED THE NIGHTMARE</h1><p id="winTxt"></p><button id="btnNext">NEXT LEVEL</button></div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
